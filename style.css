@@ -483,3 +483,66 @@ section {
     display: none;
   }
 }
+
+/* ACCESSIBILITY */
+.product-card:focus-visible,
+.cart-btn:focus-visible,
+.floating-cart:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hidden {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+
+/* ACCESSIBILITY */
+.product-card:focus-visible,
+.cart-btn:focus-visible,
+.floating-cart:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hidden {
+    opacity: 1;
+    transform: none;
+  }
+}
