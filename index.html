@@ -13,6 +13,8 @@
   />
 
   <!-- Custom CSS -->
+  <link rel="preload" as="image" href="./images/hero-fashion.jpg" />
+  <link rel="preload" as="image" href="./images/hero-fashion.jpg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -32,6 +34,9 @@
       type="button"
       data-bs-toggle="collapse"
       data-bs-target="#navMenu"
+      aria-controls="navMenu"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
     >
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -65,6 +70,8 @@
           <button
             class="cart-btn"
             type="button"
+            aria-label="Open shopping cart"
+            aria-label="Open shopping cart"
             data-bs-toggle="offcanvas"
             data-bs-target="#cartOffcanvas"
           >
@@ -167,7 +174,7 @@
           data-price="129"
           data-img="./images/beige-blazer.jpg"
           data-desc="Elegant tailored blazer designed for timeless sophistication."
-        >
+         tabindex="0" role="button" tabindex="0" role="button">
           <img src="./images/beige-blazer.jpg" class="card-img-top" alt="Beige Blazer" />
 
           <div class="card-body">
@@ -186,8 +193,8 @@
           data-price="89"
           data-img="./images/white-dress.jpg"
           data-desc="Clean, modern silhouette perfect for refined everyday wear."
-        >
-          <img src="./images/white-dress.jpg" class="card-img-top" alt="White Dress" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/white-dress.jpg" class="card-img-top" alt="White Dress" />
 
           <div class="card-body">
             <h5>Minimal White Dress</h5>
@@ -205,8 +212,8 @@
           data-price="149"
           data-img="./images/nude-heels.jpg"
           data-desc="Premium nude heels crafted for elegance and comfort."
-        >
-          <img src="./images/nude-heels.jpg" class="card-img-top" alt="Nude Heels" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/nude-heels.jpg" class="card-img-top" alt="Nude Heels" />
 
           <div class="card-body">
             <h5>Luxury Nude Heels</h5>
@@ -224,8 +231,8 @@
           data-price="179"
           data-img="./images/leather-boots.jpg"
           data-desc="Sophisticated leather boots with modern structure."
-        >
-          <img src="./images/leather-boots.jpg" class="card-img-top" alt="Leather Boots" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/leather-boots.jpg" class="card-img-top" alt="Leather Boots" />
 
           <div class="card-body">
             <h5>Premium Leather Boots</h5>
@@ -243,8 +250,8 @@
           data-price="199"
           data-img="./images/leather-handbag.jpg"
           data-desc="Luxury handbag blending elegance with modern minimalism."
-        >
-          <img src="./images/leather-handbag.jpg" class="card-img-top" alt="Leather Handbag" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/leather-handbag.jpg" class="card-img-top" alt="Leather Handbag" />
 
           <div class="card-body">
             <h5>Signature Leather Handbag</h5>
@@ -262,8 +269,8 @@
           data-price="119"
           data-img="./images/elegant-tote.jpg"
           data-desc="Minimal luxury tote for work, travel, and refined lifestyle."
-        >
-          <img src="./images/elegant-tote.jpg" class="card-img-top" alt="Elegant Tote" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/elegant-tote.jpg" class="card-img-top" alt="Elegant Tote" />
 
           <div class="card-body">
             <h5>Elegant Everyday Tote</h5>
@@ -281,8 +288,8 @@
           data-price="249"
           data-img="./images/gold-watch.jpg"
           data-desc="Refined statement piece with timeless luxury appeal."
-        >
-          <img src="./images/gold-watch.jpg" class="card-img-top" alt="Gold Watch" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/gold-watch.jpg" class="card-img-top" alt="Gold Watch" />
 
           <div class="card-body">
             <h5>Gold Luxury Watch</h5>
@@ -300,8 +307,8 @@
           data-price="95"
           data-img="./images/designer-sunglasses.jpg"
           data-desc="Modern luxury sunglasses with timeless appeal."
-        >
-          <img src="./images/designer-sunglasses.jpg" class="card-img-top" alt="Designer Sunglasses" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/designer-sunglasses.jpg" class="card-img-top" alt="Designer Sunglasses" />
 
           <div class="card-body">
             <h5>Designer Sunglasses</h5>
@@ -319,8 +326,8 @@
           data-price="159"
           data-img="./images/silk-set.jpg"
           data-desc="Luxury silk outfit designed for modern elegance."
-        >
-          <img src="./images/silk-set.jpg" class="card-img-top" alt="Silk Set" />
+         tabindex="0" role="button">
+          <img loading="lazy" decoding="async" src="./images/silk-set.jpg" class="card-img-top" alt="Silk Set" />
 
           <div class="card-body">
             <h5>Silk Evening Set</h5>
@@ -340,7 +347,7 @@
     <div class="row align-items-center">
 
       <div class="col-md-6">
-        <img src="./images/about-luxury.jpg" alt="Luxury fashion brand" class="img-fluid rounded about-img" />
+        <img loading="lazy" decoding="async" src="./images/about-luxury.jpg" alt="Luxury fashion brand" class="img-fluid rounded about-img" />
       </div>
 
       <div class="col-md-6">
@@ -411,8 +418,9 @@
       </p>
 
       <form class="newsletter-form mt-4">
-        <input type="email" placeholder="Enter your email" required />
-        <button class="btn btn-warning">Subscribe</button>
+        <label class="visually-hidden" for="newsletterEmail">Email address</label>
+        <input id="newsletterEmail" type="email" placeholder="Enter your email" autocomplete="email" required />
+        <button class="btn btn-warning" type="submit">Subscribe</button>
       </form>
     </div>
   </section>
@@ -479,7 +487,7 @@
   <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
     <div class="offcanvas-header">
       <h5 class="offcanvas-title">Your Cart</h5>
-      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
     </div>
 
     <div class="offcanvas-body">
@@ -501,6 +509,8 @@
   <button
     class="floating-cart"
     type="button"
+    aria-label="Open shopping cart"
+    aria-label="Open shopping cart"
     data-bs-toggle="offcanvas"
     data-bs-target="#cartOffcanvas"
   >
